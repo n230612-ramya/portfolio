@@ -1,0 +1,213 @@
+/* General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color:WHITE
+    color: BLACK ;
+}
+/* Navigation */
+header {
+    background-color: DARKGREEN;
+    padding: 20px 8%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: MINTCREAM;
+    font-size: 28px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: darkgrey;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: GREEN;
+}
+
+/* Home Section */
+.home {
+    min-height: 85vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 40px 8%;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.intro {
+    max-width: 450px;
+}
+
+.intro h1 {
+    color: green;
+    font-size: 45px;
+    margin: 10px 0;
+}
+
+.intro h3 {
+    margin-bottom: 15px;
+}
+
+.intro p {
+    line-height: 1.7;
+}
+
+
+.profile {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid green;
+        outline: 3px solid greenyellow;
+
+}
+
+.profile_photo{
+    width: 100%;
+    height: 100%;
+    max-width: 300px;
+    max-height: 300px;
+    border-radius:50%;object-fit: cover;
+    postion:relative;
+    z-index:1;
+    border: 5px solid green;
+    box-shadow: 0 10px 30px rgba;
+}
+
+
+/* Button */
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: greenyellow;
+    color: green;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+/* Common Sections */
+section:not(.home) {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: darkgreen;
+    margin-bottom: 25px;
+}
+
+/* Cards */
+.card {
+    background-color: greenyellow;
+    padding: 25px;
+    border-radius: 12px;
+    max-width: 700px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-direction:row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.skill-card {
+    background-color: MINTCREAM;
+    padding: 25px;
+    width: 180px;
+    border-radius: 12px;
+    border: 3px solid LIGHTGREEN;
+}
+
+.skill-card h3 {
+    color: green;
+    margin-bottom: 10px;
+}
+
+/* Contact */
+#contact a {
+    color: GREEN;
+    text-decoration: none;
+}
+
+/* Footer */
+footer {
+    background-color: mintcream;
+    text-align: center;
+    padding: 20px;
+    color: green;
+}
+
+/* Mobile View */
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .home {
+        text-align: center;
+    }
+
+    .intro h1 {
+        font-size: 35px;
+    }
+}
+
+#education {
+    text-align: center;
+    padding: 30px;
+}
+
+.edu-box {
+    background-color: mintcream;
+    border: 1px solid greenyellow;
+    padding: 15px;
+    margin: 15px auto;
+    width: 70%;
+    border-radius: 10px;
+}
+
+.edu-box h3 {
+    color: green;
+}
+
+.edu-box p {
+    color: #333;
+}
