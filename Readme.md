@@ -31,4 +31,12 @@ I am a Computer Science Engineering student passionate about web development and
 - HTML5
 - CSS3
 
+## Connect With Me
+
+- *Email:* [n230612@rguktn.ac.in](mailto:n230612@rguktn.ac.in)
+- *GitHub:* [Visit My GitHub](https://github.com/n230612-ramya)
+- *LinkedIn:* [Visit My LinkedIn](https://www.linkedin.com/in/ramyasri-chandaka-3a11a5455/)
+
+---
+
 © 2026 Ramya Sri. All Rights Reserved.
