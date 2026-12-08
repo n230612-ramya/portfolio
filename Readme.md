@@ -1,42 +1,66 @@
-# Ramya Sri | Personal Portfolio
+#  Personal Portfolio Website
 
-Welcome to my personal portfolio! This website showcases my skills, educational background, and professional profile as a Computer Science Engineering student.
+Welcome to my personal portfolio repository!
 
-## About Me
+This project showcases my profile, technical skills, educational background, and contact information through a clean and responsive portfolio website.
 
-I am a Computer Science Engineering student passionate about web development and programming. I enjoy learning new technologies and building my technical skills.
+##  About Me
 
-## Technical Skills
+Hi! I'm *Ramya Sri*, an aspiring web developer passionate about building user-friendly and visually appealing websites.
 
-- HTML
-- CSS
-- DBMS
-- Data Structures
+I enjoy learning new technologies, improving my programming skills, and creating projects that help me grow as a developer.
 
-## Education
+## Project Overview
 
-- Computer Science and Engineering
+The Personal Portfolio Website is designed to provide a professional online presence where visitors can learn more about me, explore my technical skills, and connect with me.
 
-## Portfolio Features
+### Features
 
-- Personal Introduction
-- Profile Photograph
-- Technical Skills
-- Education Details
-- Contact Information
-- LinkedIn Profile
+- Clean and professional user interface
+- About Me section
+- Technical Skills showcase
+- Education details
+- Contact information
+- Social media profile links
+- Responsive website design
 
 ## Technologies Used
 
-- HTML5
-- CSS3
+- HTML – For structuring web pages
+- CSS3 – For styling and layout design
 
-## Connect With Me
+## Project Structure
+
+text
+Personal-Portfolio/
+│
+├── index.html
+├── style.css
+├── images/
+│   └── profile.jpg
+│
+└── README.md
+
+
+##  Connect With Me
 
 - *Email:* [n230612@rguktn.ac.in](mailto:n230612@rguktn.ac.in)
-- *GitHub:* [Visit My GitHub](https://github.com/n230612-ramya)
-- *LinkedIn:* [Visit My LinkedIn](https://www.linkedin.com/in/ramyasri-chandaka-3a11a5455/)
+- *GitHub:* [Ramya Sri](https://github.com/n230612-ramya)
+- *LinkedIn:* [Ramya Sri](https://www.linkedin.com/in/ramyasri-chandaka-3a11a5455/)
+
+## Future Enhancements
+
+- Add JavaScript functionality
+- Improve website responsiveness
+- Add more projects to the portfolio
+- Enhance UI/UX design
+
+##  License
+
+This project is created for personal portfolio and educational purposes.
 
 ---
+
+*Designed & Developed by Ramya Sri*
 
 © 2026 Ramya Sri. All Rights Reserved.
